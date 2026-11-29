@@ -1,6 +1,8 @@
 # 🐱 Fat Cat Reminder
 
 [![License: MIT](https://img.shields.io/github/license/rajumuke-dev/fat-cat-reminder)](LICENSE) [![Platform](https://img.shields.io/badge/platform-macOS-lightgrey)](#) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![Stars](https://img.shields.io/github/stars/rajumuke-dev/fat-cat-reminder?style=social)](https://github.com/rajumuke-dev/fat-cat-reminder)
+[![Forks](https://img.shields.io/github/forks/rajumuke-dev/fat-cat-reminder)](https://github.com/rajumuke-dev/fat-cat-reminder/network/members)
+[![Issues](https://img.shields.io/github/issues/rajumuke-dev/fat-cat-reminder)](https://github.com/rajumuke-dev/fat-cat-reminder/issues)
 
 macOS menu-bar app: after a work interval it covers the screen with a transparent-background video of a fat cat that walks around, lies down, and reminds you to rest or drink water.
 
@@ -31,3 +33,14 @@ Flags: `--rest-now`, `--water-now`.
 
 ## Contributing and security
 Fork, branch, and open a Pull Request; see [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities privately per [SECURITY.md](SECURITY.md). Licensed under [MIT](LICENSE).
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#rajumuke-dev/fat-cat-reminder&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rajumuke-dev/fat-cat-reminder&type=Date&theme=dark" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rajumuke-dev/fat-cat-reminder&type=Date" />
+  </picture>
+</a>
+
+If you find this project useful, please ⭐ star the repo, it helps others discover it.
